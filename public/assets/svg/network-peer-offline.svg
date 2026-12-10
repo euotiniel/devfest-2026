@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <style>.edge{stroke:#1e1e1e;stroke-width:2.6;fill:none}.pulse{stroke-dasharray:8 11;animation:dash .9s linear infinite}.node{stroke:#1e1e1e;stroke-width:2.5}text{font:19px Arial;fill:#1e1e1e;text-anchor:middle}@keyframes dash{to{stroke-dashoffset:-38}}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+  <path class="edge pulse" d="M80,52 L280,52" />
+  <path class="edge pulse" d="M80,52 L80,182" />
+  <path class="edge " opacity=".16" d="M80,52 L180,117" />
+  <path class="edge pulse" d="M280,52 L280,182" />
+  <path class="edge " opacity=".16" d="M280,52 L180,117" />
+  <path class="edge pulse" d="M80,182 L280,182" />
+  <path class="edge " opacity=".16" d="M80,182 L180,117" />
+  <path class="edge " opacity=".16" d="M280,182 L180,117" />
+  <g>
+    <rect class="node" x="43" y="27" width="74" height="50" rx="10" fill="#ccf6c5" />
+    <text x="80" y="58">N1</text>
+  </g>
+  <g>
+    <rect class="node" x="243" y="27" width="74" height="50" rx="10" fill="#ccf6c5" />
+    <text x="280" y="58">N2</text>
+  </g>
+  <g>
+    <rect class="node" x="43" y="157" width="74" height="50" rx="10" fill="#ccf6c5" />
+    <text x="80" y="188">N3</text>
+  </g>
+  <g>
+    <rect class="node" x="243" y="157" width="74" height="50" rx="10" fill="#ccf6c5" />
+    <text x="280" y="188">N4</text>
+  </g>
+  <g>
+    <rect class="node" x="143" y="92" width="74" height="50" rx="10" fill="#f8d8d8" />
+    <text x="180" y="123">×</text>
+  </g>
+</svg>

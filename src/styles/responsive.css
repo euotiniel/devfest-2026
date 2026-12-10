@@ -1,0 +1,46 @@
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (max-width:800px) {
+  main {
+    display: block;
+  }
+  aside {
+    height: auto;
+    border: 0;
+    padding: 8px;
+    overflow: auto;
+  }
+  nav {
+    display: flex;
+  }
+  nav button {
+    white-space: nowrap;
+  }
+  .navlabel {
+    display: none;
+  }
+  .workspace {
+    padding: 12px;
+  }
+  .toolbar {
+    padding: 0 10px;
+  }
+  .tools button {
+    padding: 6px;
+    font-size: 11px;
+  }
+  .brand small {
+    display: none;
+  }
+  .meta h1 {
+    font-size: 17px;
+  }
+  .keyboard {
+    display: none;
+  }
+}

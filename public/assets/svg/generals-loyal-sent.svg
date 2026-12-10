@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 310">
+  <style>.pulse{animation:dash .9s linear infinite}text{font-family:Arial,Helvetica,sans-serif}@keyframes dash{to{stroke-dashoffset:-38}}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5 0 10Z" fill="#1e1e1e" />
+    </marker>
+  </defs>
+  <rect x="205" y="151" width="110" height="73" rx="7" fill="#ffe7a5" stroke="#1e1e1e" stroke-width="2.5" />
+  <path d="M215 151v-15h20v15h20v-15h20v15h20v-15h10v15 M247 224v-28h26v28" fill="none" stroke="#1e1e1e" stroke-width="2.5" />
+  <text x="260" y="182" font-size="17" text-anchor="middle">CIDADE</text>
+  <path d="M231 76L103 220" stroke="#1e1e1e" stroke-width="3" fill="none" class="pulse" stroke-dasharray="9 9" marker-end="url(#arr)" />
+  <text x="142" y="136" fill="#1e1e1e" font-size="18" text-anchor="middle">ATACAR</text>
+  <path d="M290 76L416 220" stroke="#1e1e1e" stroke-width="3" fill="none" class="pulse" stroke-dasharray="9 9" marker-end="url(#arr)" />
+  <text x="378" y="136" fill="#1e1e1e" font-size="18" text-anchor="middle">ATACAR</text>
+  <g>
+    <circle cx="260" cy="49" r="36" fill="#ccf6c5" stroke="#1e1e1e" stroke-width="3" />
+    <path d="M248 57v-19h24v19 M244 57h32" stroke="#1e1e1e" stroke-width="3" fill="none" />
+    <text x="260" y="70" text-anchor="middle" font-size="14">G1</text>
+  </g>
+  <g>
+    <circle cx="77" cy="250" r="36" fill="#ccf6c5" stroke="#1e1e1e" stroke-width="3" />
+    <path d="M65 258v-19h24v19 M61 258h32" stroke="#1e1e1e" stroke-width="3" fill="none" />
+    <text x="77" y="271" text-anchor="middle" font-size="14">G2</text>
+  </g>
+  <g>
+    <circle cx="443" cy="250" r="36" fill="#ccf6c5" stroke="#1e1e1e" stroke-width="3" />
+    <path d="M431 258v-19h24v19 M427 258h32" stroke="#1e1e1e" stroke-width="3" fill="none" />
+    <text x="443" y="271" text-anchor="middle" font-size="14">G3</text>
+  </g>
+</svg>
