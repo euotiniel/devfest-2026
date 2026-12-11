@@ -35,7 +35,7 @@ export default function Speaker() {
 
               <div className="card">
                 <h3>4º ano de Engenharia Informática</h3>
-                <p>Harvard</p>
+                <p>Harvard University</p>
               </div>
 
               
