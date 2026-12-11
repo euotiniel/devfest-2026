@@ -29,14 +29,16 @@ export default function Speaker() {
               </div>
 
               <div className="card">
-                <h3>Engenharia Informática</h3>
-                <p>Universidade Católica de Angola</p>
+                <h3>Coordenador da Faculdade de Engenharia</h3>
+                <p>Associação dos Estudantes da UCAN</p>
               </div>
 
               <div className="card">
-                <h3>Coordenador de Engenharia</h3>
-                <p>Associação dos Estudantes da UCAN</p>
+                <h3>4º ano de Engenharia Informática</h3>
+                <p>Harvard</p>
               </div>
+
+              
             </div>
           </div>
         </div>
